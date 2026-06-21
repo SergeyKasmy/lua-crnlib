@@ -25,4 +25,26 @@ function M.instance_of(class, instance)
   return setmetatable(instance, class)
 end
 
+--- Merges the key-value pairs of one or more tables into a new table.
+--- Later tables' keys take precedence over earlier ones.
+---
+--- # Example
+--- ```lua
+--- local base = { a = 1, b = 2 }
+--- local merged = tbl.concat(base, { b = 3, c = 4 })
+--- -- merged == { a = 1, b = 3, c = 4 }
+--- ```
+---@generic T
+---@param ... T
+---@return T
+function M.concat(...)
+  local result = {}
+  for _, t in ipairs({ ... }) do
+    for k, v in pairs(t) do
+      result[k] = v
+    end
+  end
+  return result
+end
+
 return M

@@ -1,4 +1,4 @@
-local tbl = require("lua.lib.table")
+local tbl = require("crnlib.table")
 
 -- A Rust-like Option type
 ---@generic T

@@ -1,7 +1,7 @@
-local tbl = require("lua.lib.table")
+local tbl = require("crnlib.table")
 local M = {}
 -- register early so submodule circular requires receive this partial table
-package.loaded["lua.lib.iter"] = M
+package.loaded["crnlib.iter"] = M
 
 ---@generic T
 ---@class Iter<T>
@@ -11,13 +11,13 @@ package.loaded["lua.lib.iter"] = M
 M.Iter = tbl.type()
 
 -- submodules require this module, so Iter must exist before they load
-local ArrayIter = require("lua.lib.iter.array")
-local ChainIter = require("lua.lib.iter.chain")
-local MapIter = require("lua.lib.iter.map")
-local FilterIter = require("lua.lib.iter.filter")
-local EnumerateIter = require("lua.lib.iter.enumerate")
-local SkipIter = require("lua.lib.iter.skip")
-local DestructuredEnumerateIter = require("lua.lib.iter.destructured_enumerate")
+local ArrayIter = require("crnlib.iter.array")
+local ChainIter = require("crnlib.iter.chain")
+local MapIter = require("crnlib.iter.map")
+local FilterIter = require("crnlib.iter.filter")
+local EnumerateIter = require("crnlib.iter.enumerate")
+local SkipIter = require("crnlib.iter.skip")
+local DestructuredEnumerateIter = require("crnlib.iter.destructured_enumerate")
 
 ---@generic T
 ---@param self Iter<T>

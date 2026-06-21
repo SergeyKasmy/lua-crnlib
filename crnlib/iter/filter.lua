@@ -1,5 +1,5 @@
-local Iter = require("lua.lib.iter").Iter
-local tbl = require("lua.lib.table")
+local Iter = require("crnlib.iter").Iter
+local tbl = require("crnlib.table")
 
 ---@generic T
 ---@class FilterIter<T> : Iter<T>

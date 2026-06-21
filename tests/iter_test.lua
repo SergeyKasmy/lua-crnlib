@@ -1,5 +1,5 @@
-local iter = require("lua.lib.iter")
-local tbl = require("lua.lib.table")
+local iter = require("crnlib.iter")
+local tbl = require("crnlib.table")
 local t = require("tests.common")
 local new = iter.new
 

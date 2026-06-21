@@ -1,4 +1,4 @@
-local Option = require("lua.lib.option")
+local Option = require("crnlib.option")
 local t = require("tests.common")
 
 local test, eq, errors = t.test, t.eq, t.errors
